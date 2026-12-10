@@ -332,7 +332,8 @@ p { margin: 0; }
 .shot img { width: 100%; }
 
 .gallery-title { text-align: center; margin: clamp(72px, 10vw, 112px) 0 28px; font-size: 22px; }
-.gallery { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.gallery { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; }
+@media (max-width: 1000px) { .gallery { grid-template-columns: repeat(3, 1fr); } }
 @media (max-width: 600px) { .gallery { grid-template-columns: repeat(2, 1fr); } }
 .gallery .shot { border-radius: 9px; }
 
