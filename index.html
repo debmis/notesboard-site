@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Notes Board: every note you need, side by side</title>
+  <meta name="description" content="Keep your draft, outline, sources and scratch notes side by side in one calm window. Up to eight plain-text and Markdown notes, offline, no account. Free on the Microsoft Store.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#F0E4CF" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0D0E12" media="(prefers-color-scheme: dark)">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Notes Board: every note you need, side by side">
+  <meta property="og:description" content="Up to eight plain-text and Markdown notes in one calm window. Offline, no account. Free for Windows.">
+  <meta property="og:image" content="assets/social.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <svg width="0" height="0" class="sprite" aria-hidden="true">
+    <defs>
+      <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></symbol>
+      <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15l12-7.5z"/></symbol>
+      <symbol id="i-columns" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16"/><path d="M15 4v16"/></symbol>
+      <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6"/><path d="M9 17h4"/></symbol>
+      <symbol id="i-history" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l3 2"/></symbol>
+      <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+      <symbol id="i-list" viewBox="0 0 24 24"><path d="M4 6h16"/><path d="M8 12h12"/><path d="M12 18h8"/></symbol>
+      <symbol id="i-layout" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.9 4.9 1.4 1.4"/><path d="m17.7 17.7 1.4 1.4"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m4.9 19.1 1.4-1.4"/><path d="m17.7 6.3 1.4-1.4"/></symbol>
+      <symbol id="i-send" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></symbol>
+      <symbol id="i-wifi-off" viewBox="0 0 24 24"><path d="M2 2l20 20"/><path d="M8.5 16.5a5 5 0 0 1 7 0"/><path d="M5 12.9a10 10 0 0 1 5.2-2.7"/><path d="M19 12.9a10 10 0 0 0-2.3-1.6"/><path d="M2 8.8a15 15 0 0 1 4.2-2.6"/><path d="M22 8.8A15 15 0 0 0 11 5"/><path d="M12 20h.01"/></symbol>
+      <symbol id="i-user-x" viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0"/><path d="m17 8 5 5"/><path d="m22 8-5 5"/></symbol>
+      <symbol id="i-eye-off" viewBox="0 0 24 24"><path d="M2 2l20 20"/><path d="M6.7 6.7C4.3 8.2 2.7 10.4 2 12c1.5 3.5 5.4 7 10 7 1.9 0 3.6-.6 5.1-1.5"/><path d="M10 5.2c.6-.1 1.3-.2 2-.2 4.6 0 8.5 3.5 10 7-.4 1-1.1 2.1-2 3.1"/><path d="M14.1 14.1a3 3 0 0 1-4.2-4.2"/></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12"/><path d="M18 6 6 18"/></symbol>
+      <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+      <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    </defs>
+  </svg>
+
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top" aria-label="Notes Board home">
+        <img src="assets/icon-192.png" width="32" height="32" alt="">
+        <span>Notes Board</span>
+      </a>
+      <nav aria-label="Sections">
+        <a href="#features">Features</a>
+        <a href="#video">Trailer</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="#privacy">Privacy</a>
+      </nav>
+      <a class="btn btn-primary btn-sm store-link" href="https://apps.microsoft.com/detail/9MV773FHSC7N">
+        <svg class="icon"><use href="#i-download"/></svg>Get it free
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-notes" aria-hidden="true">
+        <span class="mini n-teal" style="--x:4%;--y:18%;--r:-8deg"></span>
+        <span class="mini n-amber" style="--x:12%;--y:62%;--r:6deg"></span>
+        <span class="mini n-rose" style="--x:84%;--y:14%;--r:9deg"></span>
+        <span class="mini n-blue" style="--x:90%;--y:56%;--r:-5deg"></span>
+        <span class="mini n-olive small" style="--x:22%;--y:36%;--r:12deg"></span>
+        <span class="mini n-indigo small" style="--x:74%;--y:40%;--r:-12deg"></span>
+      </div>
+
+      <div class="wrap hero-copy">
+        <p class="eyebrow"><span class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Free for Windows 10 and 11</p>
+        <h1>Every note you need, <span class="hl">side by side.</span></h1>
+        <p class="lede">Keep your draft, outline, sources and scratch notes open in one calm window. Up to eight plain-text and Markdown notes, arranged your way, right where you left them.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary btn-lg store-link" href="https://apps.microsoft.com/detail/9MV773FHSC7N">
+            <svg class="icon"><use href="#i-download"/></svg>
+            <span><small>Download from the</small>Microsoft Store</span>
+          </a>
+          <a class="btn btn-ghost btn-lg" href="#video">
+            <svg class="icon icon-fill"><use href="#i-play"/></svg>Watch the trailer
+          </a>
+        </div>
+        <ul class="facts" aria-label="At a glance">
+          <li>Free</li>
+          <li>Works offline</li>
+          <li>No account</li>
+          <li>x64 and ARM64</li>
+        </ul>
+      </div>
+
+      <div class="wrap hero-shot">
+        <figure class="window">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="assets/shots/02-dark-mono-markdown.webp">
+            <img src="assets/shots/01-side-by-side.webp" width="1920" height="1080"
+                 alt="Notes Board with six colored notes in three columns: a draft, an outline, sources, quotes, a to-do list and ideas.">
+          </picture>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker">Built for writing with sources</p>
+          <h2>One board. All your notes in view.</h2>
+          <p>No more juggling tabs and windows. Notes Board gives every piece of your work its own pane, its own color and its own number.</p>
+        </header>
+
+        <div class="features">
+          <article class="note-card n-teal">
+            <header><span class="chip">1</span><h3>Side by side</h3><svg class="icon"><use href="#i-columns"/></svg></header>
+            <p>Open up to eight notes in one to four columns. Drag dividers to resize, drag a header to rearrange, expand one to focus.</p>
+          </article>
+          <article class="note-card n-amber">
+            <header><span class="chip">2</span><h3>Real files</h3><svg class="icon"><use href="#i-file"/></svg></header>
+            <p>TXT, Markdown, LOG, JSON, YAML and CSV. Encodings and line endings are kept, and nothing is overwritten if the file changed on disk.</p>
+          </article>
+          <article class="note-card n-indigo">
+            <header><span class="chip">3</span><h3>Scratch notes</h3><svg class="icon"><use href="#i-history"/></svg></header>
+            <p>Saved as you type, no file needed. Name them, and bring back any of 20 earlier versions of text you cleared or overwrote.</p>
+          </article>
+          <article class="note-card n-rose">
+            <header><span class="chip">4</span><h3>Find anything</h3><svg class="icon"><use href="#i-search"/></svg></header>
+            <p>Find and replace in a note, search every note at once, and jump to any Markdown heading from the outline.</p>
+          </article>
+          <article class="note-card n-blue">
+            <header><span class="chip">5</span><h3>Workspaces</h3><svg class="icon"><use href="#i-layout"/></svg></header>
+            <p>Save a whole board as a .notesboard file: order, columns, sizes, colors and links to your files. Reopen it any time.</p>
+          </article>
+          <article class="note-card n-olive">
+            <header><span class="chip">6</span><h3>Make it yours</h3><svg class="icon"><use href="#i-sun"/></svg></header>
+            <p>Light or Dark, minimal or fully colored notes, eight note colors, a clean sans or a markdown-aware mono font, three text sizes.</p>
+          </article>
+          <article class="note-card n-terracotta">
+            <header><span class="chip">7</span><h3>Start faster</h3><svg class="icon"><use href="#i-send"/></svg></header>
+            <p>Templates for meetings, outlines, sources and to-dos. Send selected text to another note. Reopen recent files and boards in a click.</p>
+          </article>
+          <article class="note-card n-slate">
+            <header><span class="chip">8</span><h3>Pick up where you left off</h3><svg class="icon"><use href="#i-list"/></svg></header>
+            <p>Close the app and reopen it: your layout, scratch notes and unsaved file edits all come back, exactly as you left them.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section video-band" id="video">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker">One-minute tour</p>
+          <h2>See Notes Board in action</h2>
+        </header>
+        <div class="player">
+          <video id="trailer" controls playsinline preload="none" poster="assets/trailer-poster.webp" width="1920" height="1080">
+            <source src="assets/trailer.mp4" type="video/mp4">
+            Your browser can't play this video. <a href="assets/trailer.mp4">Download the trailer</a>.
+          </video>
+          <button class="play" type="button" aria-label="Play the trailer">
+            <svg class="icon icon-fill"><use href="#i-play"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="screenshots">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker">A closer look</p>
+          <h2>Calm by default. Powerful when you need it.</h2>
+        </header>
+
+        <div class="showcase">
+          <div class="show-row">
+            <button class="shot" type="button" data-index="2">
+              <img src="assets/shots/03-focus-expanded-960.webp" srcset="assets/shots/03-focus-expanded-960.webp 960w, assets/shots/03-focus-expanded.webp 1920w" sizes="(min-width: 960px) 58vw, 100vw" width="1920" height="1080" loading="lazy" alt="One note expanded to fill the window.">
+            </button>
+            <div class="show-text">
+              <span class="tag n-teal">Focus</span>
+              <h3>Expand one note, keep the rest close</h3>
+              <p>Double-click a header to give one note the whole window. Press Esc and the full board is back, just as it was.</p>
+            </div>
+          </div>
+          <div class="show-row flip">
+            <button class="shot" type="button" data-index="6">
+              <img src="assets/shots/08-find-replace-960.webp" srcset="assets/shots/08-find-replace-960.webp 960w, assets/shots/08-find-replace.webp 1920w" sizes="(min-width: 960px) 58vw, 100vw" width="1920" height="1080" loading="lazy" alt="The find and replace bar open in a note, with a match count.">
+            </button>
+            <div class="show-text">
+              <span class="tag n-rose">Find and replace</span>
+              <h3>Change every mention in one step</h3>
+              <p>Ctrl+F finds with a live match count and match case. Ctrl+H replaces one match or all of them, and Ctrl+Z takes it back.</p>
+            </div>
+          </div>
+          <div class="show-row">
+            <button class="shot" type="button" data-index="7">
+              <img src="assets/shots/09-search-all-960.webp" srcset="assets/shots/09-search-all-960.webp 960w, assets/shots/09-search-all.webp 1920w" sizes="(min-width: 960px) 58vw, 100vw" width="1920" height="1080" loading="lazy" alt="Search all notes panel listing matches across several notes.">
+            </button>
+            <div class="show-text">
+              <span class="tag n-blue">Search all notes</span>
+              <h3>Every note, searched at once</h3>
+              <p>Ctrl+Shift+F looks through the whole board and jumps straight to the match you pick, wherever it lives.</p>
+            </div>
+          </div>
+          <div class="show-row flip">
+            <button class="shot" type="button" data-index="1">
+              <img src="assets/shots/02-dark-mono-markdown-960.webp" srcset="assets/shots/02-dark-mono-markdown-960.webp 960w, assets/shots/02-dark-mono-markdown.webp 1920w" sizes="(min-width: 960px) 58vw, 100vw" width="1920" height="1080" loading="lazy" alt="Dark theme with the mono font, showing Markdown, YAML, JSON and log files.">
+            </button>
+            <div class="show-text">
+              <span class="tag n-indigo">Dark and Mono</span>
+              <h3>Made for prose and for code</h3>
+              <p>Switch to Dark and the Mono font, which tints markdown markers and shows a block caret. Give any one note its own font and size.</p>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="gallery-title">All screenshots</h3>
+        <ul class="gallery" id="gallery">
+          <li><button class="shot" type="button" data-index="0"><img src="assets/shots/01-side-by-side-960.webp" width="960" height="540" loading="lazy" alt="Keep a draft, outline, sources and scratch notes side by side, each in its own color."></button></li>
+          <li><button class="shot" type="button" data-index="1"><img src="assets/shots/02-dark-mono-markdown-960.webp" width="960" height="540" loading="lazy" alt="Dark theme and the Mono font, which tints markdown markers."></button></li>
+          <li><button class="shot" type="button" data-index="2"><img src="assets/shots/03-focus-expanded-960.webp" width="960" height="540" loading="lazy" alt="Expand any note to focus on it. Press Esc to return to the whole board."></button></li>
+          <li><button class="shot" type="button" data-index="3"><img src="assets/shots/04-appearance-menu-960.webp" width="960" height="540" loading="lazy" alt="Choose your theme, minimal or colored notes, a sans or mono font, and the text size."></button></li>
+          <li><button class="shot" type="button" data-index="4"><img src="assets/shots/06-eight-notes-960.webp" width="960" height="540" loading="lazy" alt="Up to eight notes in one to four columns."></button></li>
+          <li><button class="shot" type="button" data-index="5"><img src="assets/shots/07-note-menu-960.webp" width="960" height="540" loading="lazy" alt="Give each note its own color, font and text size, and move it on the board."></button></li>
+          <li><button class="shot" type="button" data-index="6"><img src="assets/shots/08-find-replace-960.webp" width="960" height="540" loading="lazy" alt="Find and replace in a note, with a match count and match case."></button></li>
+          <li><button class="shot" type="button" data-index="7"><img src="assets/shots/09-search-all-960.webp" width="960" height="540" loading="lazy" alt="Search every note at once and jump straight to the match."></button></li>
+          <li><button class="shot" type="button" data-index="8"><img src="assets/shots/10-outline-960.webp" width="960" height="540" loading="lazy" alt="Jump to any heading in a long Markdown note."></button></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section keys-band">
+      <div class="wrap keys-grid">
+        <div>
+          <p class="kicker">Built for the keyboard</p>
+          <h2>Your hands never leave the keys</h2>
+          <p class="muted">Every action has a shortcut. Notes Board also works with Narrator, keyboard navigation and Windows contrast themes.</p>
+        </div>
+        <dl class="keys">
+          <div><dt><kbd>Ctrl</kbd><kbd>N</kbd></dt><dd>New note</dd></div>
+          <div><dt><kbd>Ctrl</kbd><kbd>1</kbd>–<kbd>8</kbd></dt><dd>Jump to a note</dd></div>
+          <div><dt><kbd>Ctrl</kbd><kbd>F</kbd></dt><dd>Find in a note</dd></div>
+          <div><dt><kbd>Ctrl</kbd><kbd>H</kbd></dt><dd>Replace</dd></div>
+          <div><dt><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>F</kbd></dt><dd>Search all notes</dd></div>
+          <div><dt><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>O</kbd></dt><dd>Outline</dd></div>
+          <div><dt><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>S</kbd></dt><dd>Save everything</dd></div>
+          <div><dt><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>T</kbd></dt><dd>Always on top</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section" id="privacy">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker">Private by design</p>
+          <h2>Your notes stay on your PC</h2>
+          <p>Notes Board has no network code at all. It reads only the files you open, and keeps its own session on your device.</p>
+        </header>
+        <ul class="pillars">
+          <li><svg class="icon"><use href="#i-wifi-off"/></svg><strong>Works offline</strong><span>Everything happens on your PC, with or without a connection.</span></li>
+          <li><svg class="icon"><use href="#i-user-x"/></svg><strong>No account</strong><span>No sign-up and no sign-in. Install it and start writing.</span></li>
+          <li><svg class="icon"><use href="#i-eye-off"/></svg><strong>No tracking</strong><span>No ads, no analytics, no telemetry. Not even on this page.</span></li>
+          <li><svg class="icon"><use href="#i-shield"/></svg><strong>Safe saving</strong><span>Checks for outside changes before it writes, so edits are never lost.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="final">
+      <div class="wrap final-inner">
+        <img src="assets/icon-192.png" width="96" height="96" alt="">
+        <h2>Bring your notes together</h2>
+        <p>Free on the Microsoft Store for Windows 10 (version 1809 or later) and Windows 11.</p>
+        <a class="btn btn-primary btn-lg store-link" href="https://apps.microsoft.com/detail/9MV773FHSC7N">
+          <svg class="icon"><use href="#i-download"/></svg>
+          <span><small>Download from the</small>Microsoft Store</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="#top"><img src="assets/icon-192.png" width="24" height="24" alt=""><span>Notes Board</span></a>
+      <nav aria-label="Footer">
+        <a class="store-link" href="https://apps.microsoft.com/detail/9MV773FHSC7N">Microsoft Store</a>
+        <a href="https://debmis.github.io/notesboard-privacy/">Privacy policy</a>
+        <a href="mailto:stackandflowtech@gmail.com">Support</a>
+      </nav>
+      <p>© 2026 Polestar. Microsoft Store is a trademark of the Microsoft group of companies.</p>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Screenshot viewer">
+    <figure>
+      <img id="lightbox-img" alt="">
+      <figcaption id="lightbox-cap"></figcaption>
+    </figure>
+    <button class="lb-btn lb-close" type="button" aria-label="Close"><svg class="icon"><use href="#i-x"/></svg></button>
+    <button class="lb-btn lb-prev" type="button" aria-label="Previous screenshot"><svg class="icon"><use href="#i-left"/></svg></button>
+    <button class="lb-btn lb-next" type="button" aria-label="Next screenshot"><svg class="icon"><use href="#i-right"/></svg></button>
+  </dialog>
+</body>
+</html>
